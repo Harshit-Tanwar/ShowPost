@@ -6,8 +6,8 @@ const Card = ({ post }) => {
   return (
     <div className="card">
       <button className="cancel" onClick={() => removePost(post.id)}>×</button>
-      <h3>{post.title}</h3>
-      <p>{post.body}</p>
+      <h3 style={{ paddingBottom : '10px' , paddingTop : '10px'}}>{post.title}</h3>
+      <p style={{ width : '60%'}}>{post.body}</p>
     </div>
   );
 };

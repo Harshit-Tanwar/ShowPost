@@ -7,7 +7,7 @@
 body,html {
      width: 100%;
      height: 100%;
-     
+     background-color: #CCC;
 }
 .grid {
   display: grid;
@@ -16,10 +16,9 @@ body,html {
   padding: 20px;
 }
 .card {
-  border: 1px solid #CCC;
   background-color: #FAF9FB;
   padding: 20px;
-  border-radius:  10px;
+  border-radius:  5px;
   position: relative;
 }
 .section {
